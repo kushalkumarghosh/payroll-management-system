@@ -4,6 +4,8 @@ import time
 import datetime
 from tkinter import messagebox
 
+import utils.transport
+import utils.session
 payroll = Tk()
 payroll.geometry("1350x650")
 payroll.resizable(0, 0)
